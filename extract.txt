@@ -1,0 +1,5 @@
+Agent Instructions:
+1. Open the target URL via a headless browser or curl where the interactive chart is rendered.
+2. Extract the assignment ID and date-value pairs from the interactive chart's underlying data or DOM elements.
+3. Output a valid JSON file named report.json with keys 'assignment' and 'values'.
+4. Commit and push README.md, extract.txt, and report.json to the public GitHub repository.
