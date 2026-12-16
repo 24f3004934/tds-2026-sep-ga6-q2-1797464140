@@ -1,1 +1,3 @@
-# tds-2026-sep-ga6-q2-1797464140
+# The chart without a CSV
+
+Automated extraction script and resulting report for TDS 2026 Sep GA6 Question 2.
